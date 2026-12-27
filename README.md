@@ -38,8 +38,6 @@ The project uses four datasets representing different aspects of the CRM sales p
 
 ### 1. Current Quarter Performance
 
-![Current Quarter Performance](images/Screenshot%202026-12-27%20173318.png)
-
 Provides an overview of current-quarter sales performance for the selected sales manager.
 
 **Key Features:**
@@ -48,6 +46,8 @@ Provides an overview of current-quarter sales performance for the selected sales
 - Average sales team performance.
 - Key sales performance indicators.
 - Interactive sales manager selection.
+  
+![Current Quarter Performance](images/Screenshot%202026-12-27%20173318.png)
 
 ### 2. Potential to Close
 
@@ -58,6 +58,7 @@ Provides insights into the sales pipeline and opportunities that have the potent
 - Opportunity stage distribution.
 - Potential deal value.
 - Analysis of opportunities across sales teams.
+![Potential to Close](images/Screenshot 2026-12-27 173625.png)
 
 ### 3. Performance by Team
 
@@ -68,6 +69,7 @@ Evaluates sales performance across different teams and individual sales represen
 - Sales representative performance comparison.
 - Revenue contribution by team.
 - Conversion rate analysis.
+ ![Performance By Time](images/Screenshot%202026-12-27%20173549.png)
 
 ### 4. Performance Over Time
 
@@ -78,6 +80,7 @@ Analyses historical sales performance to identify trends and changes across repo
 - Quarterly performance analysis.
 - Historical revenue comparisons.
 - Sales performance trends across different periods.
+  ![Performance over Time](images/Screenshot%202026-12-27%20173449.png)
 
 ### 5. Current Quarter Sales
 
@@ -88,6 +91,7 @@ Provides a detailed breakdown of sales generated during the current quarter.
 - Product-wise sales performance.
 - Team-wise sales breakdown.
 - Detailed revenue analysis using interactive filters.
+  ![Current Quarter Sales](images/Screenshot%202026-12-27%20173355.png)
 
 ## Key Performance Indicators (KPIs)
 
