@@ -58,6 +58,7 @@ Provides insights into the sales pipeline and opportunities that have the potent
 - Opportunity stage distribution.
 - Potential deal value.
 - Analysis of opportunities across sales teams.
+  
 ![Potential to Close](images/Screenshot 2026-12-27 173625.png)
 
 ### 3. Performance by Team
