@@ -38,6 +38,8 @@ The project uses four datasets representing different aspects of the CRM sales p
 
 ### 1. Current Quarter Performance
 
+![Current Quarter Performance](images/Screenshot%202026-12-27%20173318.png)
+
 Provides an overview of current-quarter sales performance for the selected sales manager.
 
 **Key Features:**
